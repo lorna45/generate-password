@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Generate Password</title>
+   <link rel="stylesheet" href="l.css">
+</head>
+<body>
+  <div class="container">
+      <h1><span>Generate</span><span>Password</span></h1>
+
+    <div class="display">
+      <input type="text" placeholder="Password" id="password" readonly>
+      <img id="copy-btn" src="copy.png" alt="Copy password">
+    </div>
+
+    <div class="settings">
+      <div class="option-row">
+        <label for="length">Length</label>
+        <input type="range" id="length" min="8" max="24" value="16">
+        <span id="length-value">16</span>
+      </div>
+
+      <div class="checkboxes">
+        <label><input type="checkbox" id="lowercase" checked> Lowercase</label>
+        <label><input type="checkbox" id="uppercase" checked> Uppercase</label>
+        <label><input type="checkbox" id="numbers" checked> Numbers</label>
+        <label><input type="checkbox" id="symbols" checked> Symbols</label>
+      </div>
+
+      <button id="generate">Generate Password</button>
+    </div>
+
+    <p class="footer" id="browser-info"></p>
+  </div>
+
+  <script src="pass.js"></script>
+</body>
+</html>
